@@ -1,4 +1,4 @@
-1. Edit /etc/apt/sources.list with this
+#  Edit /etc/apt/sources.list with this
 ```shell
 #------------------------------------------------------------------------------#
 #                            OFFICIAL UBUNTU REPOS                             #
