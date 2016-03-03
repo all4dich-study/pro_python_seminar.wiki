@@ -1,5 +1,5 @@
 1. Edit /etc/apt/sources.list with this
-```
+```shell
 #------------------------------------------------------------------------------#
 #                            OFFICIAL UBUNTU REPOS                             #
 #------------------------------------------------------------------------------#
@@ -26,5 +26,5 @@ deb-src http://archive.canonical.com/ubuntu trusty partner
 ###### Ubuntu Extras Repo
 deb http://extras.ubuntu.com/ubuntu trusty main
 deb-src http://extras.ubuntu.com/ubuntu trusty main
-```shell
+```
 You can generate your **_sources.list_** on https://repogen.simplylinux.ch/generate.php
