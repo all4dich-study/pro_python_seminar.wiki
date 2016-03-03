@@ -1,4 +1,4 @@
-#  Edit /etc/apt/sources.list with this
+*  Edit /etc/apt/sources.list with this and run 'sudo apt-get update'
 ```shell
 #------------------------------------------------------------------------------#
 #                            OFFICIAL UBUNTU REPOS                             #
@@ -28,5 +28,33 @@ deb http://extras.ubuntu.com/ubuntu trusty main
 deb-src http://extras.ubuntu.com/ubuntu trusty main
 ```
 You can generate your **_sources.list_** on https://repogen.simplylinux.ch/generate.php
-1. sdfsfd
-ㅁㄴㅇㄹ
+
+* Install python3 and dev packages
+```shell
+$> sudo apt-get install python3 python3.4-dev
+```
+
+* Install Pip command 
+  * Install Guide : https://pip.pypa.io/en/stable/installing/
+
+* Install Virtualenv
+  * http://virtualenv.readthedocs.org/en/latest/installation.html
+
+* Create virtual environment with **_python 3.4_**
+```shell
+$> virtualenv --python=python3 py34_env
+```
+  * virtualenv : A command 
+  * --python=python3 : Python version to use
+  * py34_env : A directory name to be created
+
+* Activate a virtual environment 
+```shell
+$> cd py34_env
+$> bin/activate
+```
+
+* Install jupyter 
+```
+$> pip install jupyter
+```
