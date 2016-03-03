@@ -1,1 +1,1 @@
-Welcome to the pro_python_seminar wiki!
+This page contains resources need to understand python and related technologies. 
