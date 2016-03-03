@@ -1,3 +1,5 @@
+# [Jupyter](http://jupyter.org ) Install Guide 
+
 *  Edit /etc/apt/sources.list with this and run 'sudo apt-get update'
 ```shell
 #------------------------------------------------------------------------------#
