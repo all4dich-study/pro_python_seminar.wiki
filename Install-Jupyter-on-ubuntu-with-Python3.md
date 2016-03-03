@@ -1,7 +1,7 @@
 # [Jupyter](http://jupyter.org ) Install Guide 
 
-*  Edit /etc/apt/sources.list with this and run 'sudo apt-get update'
-```shell
+* Edit /etc/apt/sources.list with this and run 'sudo apt-get update'
+  ```shell
 #------------------------------------------------------------------------------#
 #                            OFFICIAL UBUNTU REPOS                             #
 #------------------------------------------------------------------------------#
@@ -32,7 +32,7 @@ deb-src http://extras.ubuntu.com/ubuntu trusty main
 You can generate your **_sources.list_** on https://repogen.simplylinux.ch/generate.php
 
 * Install python3 and dev packages
-```shell
+  ```shell
 $> sudo apt-get install python3 python3.4-dev
 ```
 
@@ -43,7 +43,7 @@ $> sudo apt-get install python3 python3.4-dev
   * http://virtualenv.readthedocs.org/en/latest/installation.html
 
 * Create virtual environment with **_python 3.4_**
-```shell
+  ```shell
 $> virtualenv --python=python3 py34_env
 ```
   * virtualenv : A command 
@@ -51,12 +51,12 @@ $> virtualenv --python=python3 py34_env
   * py34_env : A directory name to be created
 
 * Activate a virtual environment 
-```shell
+  ```shell
 $> cd py34_env
 $> bin/activate
 ```
 
 * Install jupyter 
-```
+  ```
 $> pip install jupyter
 ```
